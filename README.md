@@ -1,8 +1,5 @@
 ### Olá! 👋
 
-- 🌱 Atualmente estudando: Typescript, reactJS, expressJS, prisma, tailwindCSS
-- 👯 Em busca de vaga de estágio na área de desenvolvimento
-- 🌐 Portfólio: https://arthurian-portfolio.vercel.app
 - 📫 Email: aarthur00melo@gmail.com
 
 
