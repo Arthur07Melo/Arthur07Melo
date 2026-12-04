@@ -1,4 +1,4 @@
-### Olá! 👋
+### Hello there! 👋
 
 - Software developer with 4 years of experience
 - Strong experience in developing financial solutions for big banks and companies
