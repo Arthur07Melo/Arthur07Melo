@@ -7,6 +7,7 @@
 - Worked with systems that worked as a big modular monolithic to systems that were operating with full microservices async structure.
 - AWS Certified
 - Lots of experience working with AI / Agentic Software Development Life Cycle (AI-SLDC)
+- Bachelors degree in computer science
 - 📫 Email: aarthur00melo@gmail.com
   
 ##
