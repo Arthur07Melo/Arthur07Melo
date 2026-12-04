@@ -1,21 +1,16 @@
 ### Olá! 👋
 
+- Software developer with 4 years of experience
+- Strong experience in developing financial solutions for big banks and companies
+- Experience with Java, Spring Framework, React, Vue, Serverless computing (cloudflare, amazon lambdas)
+- Have designed big systems to operate performatically for large Brazilian companies using microservices architecture, apache kafka, mongoDB, postgreSQL, AWS and Azure cloud infrastructure.
+- Worked with systems that worked as a big modular monolithic to systems that were operating with full microservices async structure.
+- AWS Certified
+- Lots of experience working with AI / Agentic Software Development Life Cycle (AI-SLDC)
 - 📫 Email: aarthur00melo@gmail.com
-
-
-<div>
-    <img align="center" width="30" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-    <img align="center" width="30" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-    <img align="center" width="30" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-    <img align="center" width="30" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-    <img align="center" width="30" height="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" />
-    <img align="center" width="30" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-    <img align="center" width="30" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original-wordmark.svg" />
-</div>
   
 ##
 
 <div>
   <a href="https://www.linkedin.com/in/arthur-ian-6220aa239/"><img align="center" height="30" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"/></a>
-  <a href="https://portfolio1-arthur07melo.vercel.app"><img align="center" height="30" src="https://img.shields.io/website-up-down-green-red/http/monip.org.svg" target="_blank"/></a>
 </div>
